@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>John Andrew C. Alvarez - QA Analyst & Automation Developer</title>
+<title>John Andrew C. Alvarez - IT Automation Developer & QA Analyst</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -137,9 +137,9 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
 
 /* ---------- SECTIONS ---------- */
 .section { padding: 68px 32px; border-top: 1px solid var(--line); scroll-margin-top: 64px; }
-.section-head { margin-bottom: 34px; }
-.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; color: var(--clay-deep); display: block; margin-bottom: 10px; }
-.section-head h2 { font-family: var(--font-display); font-size: clamp(26px, 3.4vw, 36px); font-weight: 500; margin: 0; }
+.section-head { margin-bottom: 34px; padding-left: 18px; border-left: 2px solid var(--clay); }
+.eyebrow { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0.12em; color: var(--clay-deep); display: block; margin-bottom: 8px; text-transform: uppercase; }
+.section-head h2 { font-family: var(--font-display); font-size: clamp(26px, 3.4vw, 36px); font-weight: 500; margin: 0; letter-spacing: -0.01em; }
 .section-sub { color: var(--ink-soft); max-width: 60ch; margin-top: 10px; }
 .about-text { max-width: 78ch; font-size: 16.5px; color: var(--ink-soft); }
 
@@ -267,7 +267,39 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
   font-family: var(--font-mono); font-size: 12px; color: var(--ink-soft); opacity: 0.72; margin-bottom: 16px;
 }
 .detail-status-row { display: flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-soft); margin-bottom: 10px; }
-.detail-desc { color: var(--ink-soft); font-size: 15px; }
+.detail-desc { color: var(--ink-soft); font-size: 15px; margin-bottom: 18px; }
+
+.mock-note { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.03em; text-transform: uppercase; color: var(--ink-soft); opacity: 0.75; margin: 0 0 12px; }
+.mock-panel { border: 1px solid var(--line-strong); border-radius: 8px; background: var(--paper); padding: 16px; margin-bottom: 16px; }
+.mock-stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; }
+.mock-stat { background: var(--paper-dim); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
+.mock-stat .mock-label { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
+.mock-stat .mock-value { font-family: var(--font-display); font-size: 21px; font-weight: 600; }
+.mock-pipeline { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-family: var(--font-mono); font-size: 11px; }
+.mock-pill { border: 1px solid var(--line-strong); border-radius: 20px; padding: 4px 11px; background: var(--paper-dim); color: var(--ink-soft); }
+.mock-pill.active { border-color: var(--clay); color: var(--clay-deep); background: var(--paper); }
+.mock-arrow { color: var(--ink-soft); }
+.mock-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 4px; }
+.mock-table th { text-align: left; font-family: var(--font-mono); font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-soft); padding: 6px 8px; border-bottom: 1px solid var(--line-strong); }
+.mock-table td { padding: 8px; border-bottom: 1px solid var(--line); }
+.mock-table tr:last-child td { border-bottom: none; }
+.mock-chip { display: inline-block; font-family: var(--font-mono); font-size: 10px; padding: 2px 9px; border-radius: 20px; border: 1px solid currentColor; white-space: nowrap; }
+.mock-chip.pass { color: var(--pass); }
+.mock-chip.pending { color: var(--clay-deep); }
+.mock-chip.fail { color: var(--fail); }
+.includes-block { margin-top: 4px; padding-top: 16px; border-top: 1px solid var(--line); }
+.includes-block h4 { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft); margin: 0 0 10px; }
+.includes-item { font-size: 13.5px; color: var(--ink-soft); margin-bottom: 8px; line-height: 1.5; }
+.includes-item strong { color: var(--ink); }
+.detail-live-link { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 600; color: var(--clay-deep); text-decoration: none; }
+.detail-mockup { width: 100%; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--paper-dim); margin-bottom: 8px; overflow: hidden; }
+.detail-mockup-caption { font-family: var(--font-mono); font-size: 10.5px; color: var(--ink-soft); opacity: 0.75; margin-bottom: 18px; }
+.detail-submodules { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+.detail-submodules-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--clay-deep); display: block; margin-bottom: 12px; }
+.detail-submodule-item { padding: 10px 0; border-top: 1px solid var(--line); }
+.detail-submodule-item:first-child { border-top: none; }
+.detail-submodule-item h4 { font-family: var(--font-display); font-size: 15.5px; margin: 0 0 4px; font-weight: 500; }
+.detail-submodule-item p { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width: 760px) {
@@ -298,7 +330,7 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a href="#top" class="mark">JA<span>·</span>QA</a>
+    <a href="#top" class="mark">JA<span>A</span></a>
     <nav class="nav" id="mainNav">
       <a href="#about">Summary</a>
       <a href="#education">Records</a>
@@ -323,8 +355,8 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
         <span class="badge badge--pass">● STATUS: OPEN TO WORK</span>
       </div>
       <h1>John Andrew C. Alvarez</h1>
-      <p class="role">Junior QA Analyst / IT Automation Developer</p>
-      <p class="lede">I test systems until they break, then build the automation that keeps them from breaking again. Hands-on with four production Google Apps Script systems built during my OJT practicum at ANALITECH Management Corporation.</p>
+      <p class="role">IT Automation Developer / QA Analyst</p>
+      <p class="lede">I test systems until they break, then build the automation that keeps them from breaking again. Currently maintaining a multi-module administrative platform (intake, assessment, booking, and billing) built during my OJT practicum at ANALITECH Management Corporation and retained on a project basis since.</p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn--solid">View track record</a>
         <a href="#contact" class="btn btn--outline">Get in touch</a>
@@ -340,20 +372,20 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
   <!-- 01 SUMMARY -->
   <section class="section" id="about">
     <div class="section-head">
-      <span class="eyebrow">01 — Summary</span>
+      <span class="eyebrow">Summary</span>
       <h2>Test plan for a career</h2>
     </div>
-    <p class="about-text" id="aboutText">Entry-level QA Analyst and IT Automation Developer with hands-on experience building four Google Apps Script automation systems that extend Google Sheets and Forms into full production workflows for a school client during an internship at ANALITECH Management Corporation — three in active use, one pending client deployment. Continue to maintain and extend one of these systems on an ongoing basis. Built and executed a documented test plan for my capstone project; on my own Apps Script systems, I test through deliberate failure cases and trace defects to root cause, without formal write-ups outside academic work.</p>
+    <p class="about-text" id="aboutText">Entry-level QA Analyst and IT Automation Developer with hands-on experience building and maintaining a multi-module administrative automation platform, spanning applicant intake, tuition assessment, exam booking, and invoicing, for a school client, alongside manual and functional QA on the client's public-facing portal. Retained on a project basis since my OJT practicum at ANALITECH Management Corporation. Built and executed a documented test plan for my capstone project; on my own Apps Script systems, I test through deliberate failure cases and trace defects to root cause, without formal write-ups outside academic work.</p>
     <div class="pref-block">
       <span class="pref-label">Preferences</span>
-      <p class="pref-text" id="prefText">Open to full-time, on-site or hybrid roles in QA or IT automation within Metro Manila / Bulacan. Comfortable picking up new tools quickly and documenting as I go.</p>
+      <p class="pref-text" id="prefText">Open to full-time, on-site, hybrid, or remote roles in IT automation, QA, AI-related development, or server/infrastructure maintenance, based in Metro Manila / Bulacan or remote. Comfortable picking up new tools quickly and documenting as I go.</p>
     </div>
   </section>
 
   <!-- 02 RECORDS / EDUCATION -->
   <section class="section" id="education">
     <div class="section-head">
-      <span class="eyebrow">02 — Records</span>
+      <span class="eyebrow">Records</span>
       <h2>Education</h2>
     </div>
     <div class="edu-list">
@@ -369,7 +401,7 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
         <span class="edu-years">2021 – 2022</span>
         <div>
           <h3 class="edu-school">Baliwag Polytechnic College</h3>
-          <p class="edu-degree">Senior High School — Information &amp; Communications Technology (ICT)</p>
+          <p class="edu-degree">Senior High School, Information &amp; Communications Technology (ICT)</p>
         </div>
       </div>
     </div>
@@ -409,7 +441,7 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
   <!-- 03 EXPERIENCE -->
   <section class="section" id="experience">
     <div class="section-head">
-      <span class="eyebrow">03 — Field Notes</span>
+      <span class="eyebrow">Field Notes</span>
       <h2>Experience</h2>
     </div>
     <div class="exp-list">
@@ -417,15 +449,15 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
         <span class="exp-dates">Jan 2026 – Present</span>
         <div>
           <h3 class="exp-org">ANALITECH Management Corporation</h3>
-          <p class="exp-role">IT Department Staff — QA &amp; Process Automation (Project-Based) · Imus, Cavite</p>
-          <p class="exp-desc">Own QA and automation across five production systems for one school client — manual/functional testing on the ANALI Portal, plus four Google Apps Script systems built from scratch. Combined, the two TFA intake paths have produced 198+ assessments and the billing module has processed 52 invoice records, with zero manual assignment on the automated path. Continue on a project basis post-internship, maintaining and extending the Invoice &amp; Billing System. Full breakdown in Track Record below.</p>
+          <p class="exp-role">IT Department Staff, QA &amp; Process Automation (Project-Based) · Imus, Cavite</p>
+          <p class="exp-desc">Own QA and automation across five production systems for one school client: manual/functional testing on the ANALI Portal, plus four Google Apps Script systems built from scratch. Combined, the two TFA intake paths have produced 198+ assessments and the billing module has processed 52 invoice records, with zero manual assignment on the automated path. Continue on a project basis post-internship, maintaining and extending the Invoice &amp; Billing System. Full breakdown in Track Record below.</p>
         </div>
       </div>
       <div class="exp-item">
         <span class="exp-dates">Nov 2025</span>
         <div>
           <h3 class="exp-org">Municipality of Baliwag</h3>
-          <p class="exp-role">Mini OJT — Encoding</p>
+          <p class="exp-role">Mini OJT, Encoding</p>
           <p class="exp-desc">Performed data encoding for resident records, including validating and inputting valid ID details and house numbers. Handled records with discretion given the sensitive nature of municipal data.</p>
         </div>
       </div>
@@ -435,7 +467,7 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
   <!-- 04 COVERAGE / SKILLS -->
   <section class="section" id="skills">
     <div class="section-head">
-      <span class="eyebrow">04 — Coverage</span>
+      <span class="eyebrow">Coverage</span>
       <h2>Skills &amp; tools</h2>
     </div>
     <div class="skills-grid">
@@ -445,9 +477,15 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
           <span class="chip">Manual Testing</span>
           <span class="chip">Functional Testing</span>
           <span class="chip">UI Testing</span>
+          <span class="chip">End-to-End Testing</span>
+          <span class="chip">Integration Testing</span>
           <span class="chip">Regression Testing</span>
           <span class="chip">Smoke Testing</span>
+          <span class="chip">Sanity Testing</span>
+          <span class="chip">Negative Testing</span>
+          <span class="chip">Data Validation</span>
           <span class="chip">Bug Reporting</span>
+          <span class="chip">Fix Verification</span>
         </div>
       </div>
       <div class="skill-group">
@@ -456,6 +494,7 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
           <span class="chip">Google Apps Script</span>
           <span class="chip">Google Workspace APIs</span>
           <span class="chip">Zapier</span>
+          <span class="chip">Process Automation</span>
           <span class="chip">System &amp; Workflow Design</span>
           <span class="chip">Requirements Analysis</span>
         </div>
@@ -465,7 +504,9 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
         <div class="chips">
           <span class="chip">HTML</span>
           <span class="chip">CSS</span>
+          <span class="chip">Tailwind CSS</span>
           <span class="chip">JavaScript</span>
+          <span class="chip">SQL</span>
         </div>
       </div>
       <div class="skill-group">
@@ -482,6 +523,16 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
           <span class="chip">Google Workspace</span>
           <span class="chip">Microsoft Office</span>
           <span class="chip">Figma</span>
+          <span class="chip">FormMule</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>AI &amp; Developer Tools</h3>
+        <div class="chips">
+          <span class="chip">Claude</span>
+          <span class="chip">ChatGPT</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">AI-Assisted Development</span>
         </div>
       </div>
     </div>
@@ -490,18 +541,36 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
   <!-- 05 TRACK RECORD / PROJECTS -->
   <section class="section" id="projects">
     <div class="section-head">
-      <span class="eyebrow">05 — Track Record</span>
+      <span class="eyebrow">Track Record</span>
       <h2>Projects</h2>
     </div>
     <div class="projects-grid" id="projectsGrid"></div>
   </section>
 
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal" id="detailModal" hidden>
+    <div class="modal-card detail-modal-card">
+      <button class="modal-close" onclick="closeDetailModal()" aria-label="Close">&times;</button>
+      <div class="detail-status-row">
+        <span id="detailId"></span>
+        <span class="card-status" id="detailStatus"></span>
+      </div>
+      <h3 id="detailTitle"></h3>
+      <p class="detail-desc" id="detailDesc"></p>
+      <div class="mock-note">Mockup shown with sample data for demonstration, not real client records</div>
+      <div id="detailMockup"></div>
+      <div id="detailIncludes"></div>
+      <div class="card-tags" id="detailTags"></div>
+      <div id="detailLiveLink"></div>
+    </div>
+  </div>
+
   <!-- 06 METHOD / HOW I TEST -->
   <section class="section" id="process">
     <div class="section-head">
-      <span class="eyebrow">06 — Method</span>
+      <span class="eyebrow">Method</span>
       <h2>How I approach it</h2>
-      <p class="section-sub">Not a formal QA pipeline everywhere — the depth of process depends on the project. Here's what's actually behind each claim.</p>
+      <p class="section-sub">Not a formal QA pipeline everywhere; the depth of process depends on the project. Here's what's actually behind each claim.</p>
     </div>
     <div class="process-list">
       <div class="process-item">
@@ -515,7 +584,7 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
         <span class="process-num">02</span>
         <div>
           <h3>Try to break it before I trust it</h3>
-          <p>On my own Apps Script systems, I test by deliberately trying to cause failure — double-booking the same slot, submitting with missing fields, checking whether a confirmation email or calendar update actually fired, not just that the script ran without error.</p>
+          <p>On my own Apps Script systems, I test by deliberately trying to cause failure: double-booking the same slot, submitting with missing fields, checking whether a confirmation email or calendar update actually fired, not just that the script ran without error.</p>
         </div>
       </div>
       <div class="process-item">
@@ -542,7 +611,7 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
   <!-- 07 CONTACT -->
   <section class="section" id="contact">
     <div class="section-head">
-      <span class="eyebrow">07 — Contact</span>
+      <span class="eyebrow">Contact</span>
       <h2>Let's talk</h2>
       <p class="section-sub">Brgy. Matangtubig, Baliwag, Bulacan 3006</p>
     </div>
@@ -595,7 +664,7 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
       <div>
         <span class="eyebrow">Case closed?</span>
         <h2>Let's work together.</h2>
-        <p class="footer-text">Open to QA and IT automation roles — full-time, on-site or hybrid.</p>
+        <p class="footer-text">Open to QA and IT automation roles, full-time, on-site or hybrid.</p>
       </div>
       <div class="footer-links">
         <a href="mailto:alvarez.andrew.work@gmail.com">Email</a>
@@ -605,10 +674,18 @@ h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(38px, 
         <a href="https://www.behance.net/alvarez_drew" target="_blank" rel="noopener">Behance</a>
       </div>
     </div>
-    <p class="fine-print">Built with HTML, CSS &amp; vanilla JavaScript — no framework, no dependencies you can't read.</p>
+    <p class="fine-print">Built with HTML, CSS &amp; vanilla JavaScript. No framework, no dependencies you can't read.</p>
   </footer>
 
 </main>
+
+<!-- PROJECT DETAIL MODAL -->
+<div class="modal" id="detailModal" hidden>
+  <div class="modal-card detail-modal-card">
+    <button class="modal-close" onclick="closeDetailModal()" aria-label="Close">&times;</button>
+    <div id="detailModalBody"></div>
+  </div>
+</div>
 
 <script>
 
@@ -620,16 +697,29 @@ let projects = [
     desc: "Manual and functional testing across core user flows, reporting defects and verifying fixes before release.",
     tags: ["Manual Testing", "Functional Testing", "Bug Reporting"],
     link: "",
-    icon: `<rect x="2" y="4" width="44" height="28" rx="2" stroke-width="1.5"/><line x1="2" y1="11" x2="46" y2="11" stroke-width="1.5"/><circle cx="7" cy="7.5" r="1" fill="currentColor" stroke="none"/><circle cx="11" cy="7.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="7.5" r="1" fill="currentColor" stroke="none"/><path d="M16 22l5 5 11-12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`
+    icon: `<rect x="2" y="4" width="44" height="28" rx="2" stroke-width="1.5"/><line x1="2" y1="11" x2="46" y2="11" stroke-width="1.5"/><circle cx="7" cy="7.5" r="1" fill="currentColor" stroke="none"/><circle cx="11" cy="7.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="7.5" r="1" fill="currentColor" stroke="none"/><path d="M16 22l5 5 11-12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`,
+    mockup: `<div class="mock-panel"><table class="mock-table"><tr><th>Flow Tested</th><th>Result</th></tr><tr><td>Login &amp; Registration</td><td><span class="mock-chip pass">Pass</span></td></tr><tr><td>Enrollment Inquiry Form</td><td><span class="mock-chip pass">Pass</span></td></tr><tr><td>Program Page Navigation</td><td><span class="mock-chip pass">Pass</span></td></tr><tr><td>Mobile Responsive Layout</td><td><span class="mock-chip pending">Fix Verified</span></td></tr></table></div>`
+  },
+  {
+    id: "SYS-00",
+    title: "ANALI Admin Hub: System Integration",
+    status: "IN PRODUCTION",
+    desc: "Centralized console unifying all four ANALI systems into one pipeline (consultation → TFA → enrollment → invoicing) so admin staff can monitor every applicant's progress from a single dashboard instead of checking each module separately.",
+    tags: ["System Integration", "Google Apps Script", "Dashboard Design"],
+    link: "",
+    icon: `<rect x="4" y="4" width="17" height="17" rx="1.5" stroke-width="1.5"/><rect x="27" y="4" width="17" height="17" rx="1.5" stroke-width="1.5"/><rect x="4" y="27" width="17" height="17" rx="1.5" stroke-width="1.5"/><rect x="27" y="27" width="17" height="17" rx="1.5" stroke-width="1.5"/><line x1="21" y1="12.5" x2="27" y2="12.5" stroke-width="1.5"/><line x1="12.5" y1="21" x2="12.5" y2="27" stroke-width="1.5"/><line x1="35.5" y1="21" x2="35.5" y2="27" stroke-width="1.5"/>`,
+    mockup: `<div class="mock-panel"><div class="mock-pipeline"><span class="mock-pill active">Consultation · 8</span><span class="mock-arrow">→</span><span class="mock-pill active">TFA · 5</span><span class="mock-arrow">→</span><span class="mock-pill">Enrollment · 3</span><span class="mock-arrow">→</span><span class="mock-pill">Invoicing · 2</span></div><div class="mock-stats-grid" style="margin-top:14px;"><div class="mock-stat"><div class="mock-label">Systems Linked</div><div class="mock-value">4</div></div><div class="mock-stat"><div class="mock-label">Applicants Tracked</div><div class="mock-value">18</div></div></div></div>`
   },
   {
     id: "SYS-01",
     title: "Pre-Enrollment Consultation Booking System",
     status: "IN PRODUCTION",
-    desc: "Automated application-consultation bookings with Google Apps Script — auto-emailing confirmations, syncing to Admin Calendar, and generating TFAs from form submissions. ~30 live bookings, zero manual assignment.",
-    tags: ["Google Apps Script", "Calendar API", "Automation"],
+    desc: "Automated application-consultation bookings with Google Apps Script: auto-emailing confirmations, syncing to Admin Calendar, and generating TFAs from form submissions. ~30 live bookings, zero manual assignment. Also includes a parallel digital-only intake channel for HomeLife International Academy, feeding the same TFA and enrollment pipeline.",
+    tags: ["Google Apps Script", "Calendar API", "Automation", "HomeLife Intake"],
     link: "",
-    icon: `<rect x="4" y="6" width="30" height="26" rx="2" stroke-width="1.5"/><line x1="4" y1="13" x2="34" y2="13" stroke-width="1.5"/><line x1="11" y1="3" x2="11" y2="9" stroke-width="1.5" stroke-linecap="round"/><line x1="27" y1="3" x2="27" y2="9" stroke-width="1.5" stroke-linecap="round"/><circle cx="37" cy="26" r="8" stroke-width="1.5" fill="var(--paper)"/><path d="M37 21v5l3 3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`
+    icon: `<rect x="4" y="6" width="30" height="26" rx="2" stroke-width="1.5"/><line x1="4" y1="13" x2="34" y2="13" stroke-width="1.5"/><line x1="11" y1="3" x2="11" y2="9" stroke-width="1.5" stroke-linecap="round"/><line x1="27" y1="3" x2="27" y2="9" stroke-width="1.5" stroke-linecap="round"/><circle cx="37" cy="26" r="8" stroke-width="1.5" fill="var(--paper)"/><path d="M37 21v5l3 3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+    mockup: `<div class="mock-panel"><table class="mock-table"><tr><th>Applicant</th><th>Slot</th><th>Status</th></tr><tr><td>Student A</td><td>Sep 10, 10:00 AM</td><td><span class="mock-chip pass">Confirmed</span></td></tr><tr><td>Student B</td><td>Sep 10, 2:00 PM</td><td><span class="mock-chip pending">Awaiting</span></td></tr><tr><td>Student C</td><td>Sep 12, 9:00 AM</td><td><span class="mock-chip pass">Confirmed</span></td></tr></table></div>`,
+    includes: `<div class="includes-block"><h4>Also includes</h4><div class="includes-item"><strong>HomeLife Digital Intake</strong>: a branded landing page and enrollment form for a fully digital learning track, feeding into the same consultation-to-TFA pipeline as the standard booking flow.</div></div>`
   },
   {
     id: "SYS-02",
@@ -638,27 +728,241 @@ let projects = [
     desc: "A separate exam (Learning Skills Assessment) scheduling system with confirmation dialogs, row locking, and token-based rescheduling via email action links.",
     tags: ["Google Apps Script", "Token Auth"],
     link: "",
-    icon: `<rect x="4" y="6" width="30" height="26" rx="2" stroke-width="1.5"/><line x1="4" y1="13" x2="34" y2="13" stroke-width="1.5"/><rect x="31" y="20" width="13" height="11" rx="1.5" stroke-width="1.5" fill="var(--paper)"/><path d="M34.5 20v-3a3 3 0 0 1 6 0v3" stroke-width="1.5"/>`
+    icon: `<rect x="4" y="6" width="30" height="26" rx="2" stroke-width="1.5"/><line x1="4" y1="13" x2="34" y2="13" stroke-width="1.5"/><rect x="31" y="20" width="13" height="11" rx="1.5" stroke-width="1.5" fill="var(--paper)"/><path d="M34.5 20v-3a3 3 0 0 1 6 0v3" stroke-width="1.5"/>`,
+    mockup: `<div class="mock-panel"><table class="mock-table"><tr><th>Student</th><th>Exam Slot</th><th>Action</th></tr><tr><td>Student D</td><td>Sep 15, 1:00 PM</td><td><span class="mock-chip pass">Locked In</span></td></tr><tr><td>Student E</td><td>Sep 16, 10:00 AM</td><td><span class="mock-chip pending">Reschedule Requested</span></td></tr></table></div>`
   },
   {
     id: "SYS-03",
     title: "TFA (Tuition Fee Assessment) Generator",
     status: "IN PRODUCTION",
-    desc: "The engine Admin uses to create, review, and send tuition assessments across auto-generated and manually created records. ~40 students assessed in production.",
+    desc: "The engine Admin uses to create, review, and send tuition assessments. Cut generation time from ~5 minutes to about 1 minute per record, and negative-tested the intake form across 151 records before it reliably produced 200+ documents with zero failed or rejected outputs.",
     tags: ["Google Apps Script", "PDF Generation"],
     link: "",
-    icon: `<rect x="10" y="3" width="24" height="30" rx="2" stroke-width="1.5"/><line x1="15" y1="11" x2="29" y2="11" stroke-width="1.5"/><line x1="15" y1="16" x2="29" y2="16" stroke-width="1.5"/><line x1="15" y1="21" x2="24" y2="21" stroke-width="1.5"/><rect x="15" y="25" width="18" height="8" rx="1.5" fill="currentColor" fill-opacity="0.12" stroke-width="1"/><text x="24" y="31" font-size="6" text-anchor="middle" fill="currentColor" stroke="none" font-family="var(--font-mono)">PDF</text>`
+    icon: `<rect x="10" y="3" width="24" height="30" rx="2" stroke-width="1.5"/><line x1="15" y1="11" x2="29" y2="11" stroke-width="1.5"/><line x1="15" y1="16" x2="29" y2="16" stroke-width="1.5"/><line x1="15" y1="21" x2="24" y2="21" stroke-width="1.5"/><rect x="15" y="25" width="18" height="8" rx="1.5" fill="currentColor" fill-opacity="0.12" stroke-width="1"/><text x="24" y="31" font-size="6" text-anchor="middle" fill="currentColor" stroke="none" font-family="var(--font-mono)">PDF</text>`,
+    mockup: `<div class="mock-panel"><div class="mock-pipeline" style="margin-bottom:14px;"><span class="mock-pill active">NEW</span><span class="mock-pill">SPED</span><span class="mock-pill">CONTINUING</span><span class="mock-pill">SCHOLAR</span></div><table class="mock-table"><tr><th>Student</th><th>Category</th><th>Status</th></tr><tr><td>Student F</td><td>NEW</td><td><span class="mock-chip pass">PDF Generated</span></td></tr><tr><td>Student G</td><td>CONTINUING</td><td><span class="mock-chip pending">In Review</span></td></tr></table></div>`
   },
   {
     id: "SYS-04",
     title: "Invoice & Billing System",
     status: "IN PRODUCTION",
-    desc: "The invoicing module Admin uses to generate billing statements and track payments across installment schemes. ~40 student/parent accounts served.",
-    tags: ["Google Apps Script", "Sheets API"],
+    desc: "The invoicing module Admin uses to generate billing statements and track payment transactions, with automated 7-day, 1-day, and overdue reminders for 70 students. Includes a parent-facing Payment Portal for self-service proof-of-payment submission and a separate Additional Fees Ledger tracking add-on charges like tutorial, shuttle, and uniform fees.",
+    tags: ["Google Apps Script", "Sheets API", "Payment Portal", "Fees Ledger"],
     link: "",
-    icon: `<path d="M12 3h24v27l-3-2-3 2-3-2-3 2-3-2-3 2-3-2-3 2V3z" stroke-width="1.5" stroke-linejoin="round"/><line x1="16" y1="10" x2="32" y2="10" stroke-width="1.5"/><line x1="16" y1="15" x2="32" y2="15" stroke-width="1.5"/><line x1="16" y1="20" x2="26" y2="20" stroke-width="1.5"/>`
+    icon: `<path d="M12 3h24v27l-3-2-3 2-3-2-3 2-3-2-3 2-3-2-3 2V3z" stroke-width="1.5" stroke-linejoin="round"/><line x1="16" y1="10" x2="32" y2="10" stroke-width="1.5"/><line x1="16" y1="15" x2="32" y2="15" stroke-width="1.5"/><line x1="16" y1="20" x2="26" y2="20" stroke-width="1.5"/>`,
+    mockup: `<div class="mock-panel"><div class="mock-stats-grid"><div class="mock-stat"><div class="mock-label">Active Students</div><div class="mock-value">24</div></div><div class="mock-stat"><div class="mock-label">Overdue Tranches</div><div class="mock-value" style="color:var(--fail)">4</div></div><div class="mock-stat"><div class="mock-label">Pending Review</div><div class="mock-value">2</div></div></div><table class="mock-table" style="margin-top:14px;"><tr><th>Parent</th><th>Tranche</th><th>Proof</th></tr><tr><td>Parent A</td><td>₱11,250 (Full)</td><td><span class="mock-chip pending">Awaiting Confirmation</span></td></tr><tr><td>Parent B</td><td>₱5,000 (Down Payment)</td><td><span class="mock-chip pass">Confirmed</span></td></tr></table></div>`,
+    includes: `<div class="includes-block"><h4>Also includes</h4><div class="includes-item"><strong>Parent Payment Portal</strong>: a token-linked page where parents choose down payment or full amount, pick a channel, and upload proof of payment themselves. Admin only verifies and confirms.</div><div class="includes-item"><strong>Additional Fees Ledger</strong>: tracks add-on charges (tutorial, reading headstart, math/abacus enrichment, shuttle, uniform, franchisee fees) separately from tuition tranches, with its own category breakdown and status tracking.</div></div>`
+  },
+  {
+    id: "SYS-05",
+    title: "HR Management System",
+    status: "IN PROGRESS",
+    desc: "A client-proposed HR module for ANALITECH, currently in early development. Scope not yet finalized.",
+    tags: ["Google Apps Script", "In Development"],
+    link: "",
+    icon: `<circle cx="18" cy="13" r="7" stroke-width="1.5"/><path d="M6 33c0-6.6 5.4-12 12-12s12 5.4 12 12" stroke-width="1.5"/><path d="M30 6a13 13 0 0 1 0 22" stroke-width="1.5" stroke-dasharray="3 3"/>`
+  },
+  {
+    id: "SYS-06",
+    title: "E-Commerce Marketplace",
+    status: "PLANNED",
+    desc: "Requested directly by the CEO, assigned to a two-developer team including myself. Not yet started; scope to be defined.",
+    tags: ["Planned", "Client-Requested"],
+    link: "",
+    icon: `<path d="M6 12h36l-3 20a3 3 0 0 1-3 2.6H12A3 3 0 0 1 9 32L6 12Z" stroke-width="1.5" stroke-linejoin="round"/><path d="M14 12V9a10 10 0 0 1 20 0v3" stroke-width="1.5"/>`
+  },
+  {
+    id: "SYS-07",
+    title: "Payroll System",
+    status: "PLANNED",
+    desc: "Requested directly by the CEO, assigned to a two-developer team including myself. Not yet started; scope to be defined.",
+    tags: ["Planned", "Client-Requested"],
+    link: "",
+    icon: `<rect x="6" y="8" width="36" height="26" rx="2" stroke-width="1.5"/><line x1="6" y1="16" x2="42" y2="16" stroke-width="1.5"/><circle cx="16" cy="25" r="3.5" stroke-width="1.5"/><line x1="24" y1="25" x2="34" y2="25" stroke-width="1.5"/><line x1="24" y1="30" x2="30" y2="30" stroke-width="1.5"/>`
   }
 ];
+
+/* ---------- PROJECT DETAILS (text + mockup shown in the "View case" modal) ---------- */
+/* Mockups below use illustrative fake data only — none of it reflects real
+   client figures, names, or amounts. See detail-mockup-caption for the note
+   shown alongside each one. */
+const projectDetails = {
+  "QA-01": {
+    overview: "Manual and functional QA on the ANALI Portal's core user flows: login, navigation, and form submissions across the public and admin-facing sides of the site. Issues found during testing were flagged directly to the dev team over chat as change requests, then re-verified once fixed, rather than logged through a formal defect tracker.",
+    subModules: [],
+    mockup: `<svg viewBox="0 0 400 210" xmlns="http://www.w3.org/2000/svg" width="100%">
+      <rect x="0.5" y="0.5" width="399" height="209" rx="8" fill="var(--paper)" stroke="var(--line-strong)"/>
+      <rect x="0.5" y="0.5" width="399" height="26" rx="8" fill="var(--ink)"/>
+      <rect x="0.5" y="18" width="399" height="9" fill="var(--ink)"/>
+      <circle cx="15" cy="13" r="3" fill="var(--fail)"/><circle cx="27" cy="13" r="3" fill="var(--sand)"/><circle cx="39" cy="13" r="3" fill="var(--pass)"/>
+      <text x="200" y="17" font-family="var(--font-mono)" font-size="9" fill="var(--paper)" text-anchor="middle">portal.analileaders.example</text>
+      <text x="16" y="46" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">TEST COVERAGE — CORE FLOWS</text>
+      <g font-family="var(--font-body)" font-size="11" fill="var(--ink)">
+        <text x="16" y="68">Applicant login</text>
+        <text x="16" y="92">Consultation booking form</text>
+        <text x="16" y="116">Payment proof upload</text>
+        <text x="16" y="140">Admin dashboard access</text>
+        <text x="16" y="164">TFA document download</text>
+      </g>
+      <g font-family="var(--font-mono)" font-size="9" font-weight="600">
+        <rect x="318" y="57" width="62" height="16" rx="8" fill="var(--pass)" opacity="0.15"/><text x="349" y="68" text-anchor="middle" fill="var(--pass)">PASS</text>
+        <rect x="318" y="81" width="62" height="16" rx="8" fill="var(--pass)" opacity="0.15"/><text x="349" y="92" text-anchor="middle" fill="var(--pass)">PASS</text>
+        <rect x="318" y="105" width="62" height="16" rx="8" fill="var(--fail)" opacity="0.15"/><text x="349" y="116" text-anchor="middle" fill="var(--fail)">FIXED</text>
+        <rect x="318" y="129" width="62" height="16" rx="8" fill="var(--pass)" opacity="0.15"/><text x="349" y="140" text-anchor="middle" fill="var(--pass)">PASS</text>
+        <rect x="318" y="153" width="62" height="16" rx="8" fill="var(--pass)" opacity="0.15"/><text x="349" y="164" text-anchor="middle" fill="var(--pass)">PASS</text>
+      </g>
+      <text x="16" y="196" font-family="var(--font-mono)" font-size="8" fill="var(--ink-soft)">Illustrative mockup — not a live screenshot.</text>
+    </svg>`
+  },
+  "SYS-00": {
+    overview: "The Admin Hub is a single merged Apps Script deployment that routes between the four ANALI systems by query parameter, rather than four separately-deployed apps a staff member has to bookmark and jump between. It gives whoever's on admin duty one place to see where every applicant currently sits: booked, assessed, enrolled, or billed.",
+    subModules: [],
+    mockup: `<svg viewBox="0 0 400 210" xmlns="http://www.w3.org/2000/svg" width="100%">
+      <rect x="0.5" y="0.5" width="399" height="209" rx="8" fill="var(--paper)" stroke="var(--line-strong)"/>
+      <text x="16" y="26" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">ADMIN HUB — PIPELINE OVERVIEW</text>
+      <g font-family="var(--font-body)">
+        <rect x="16" y="38" width="82" height="68" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+        <text x="57" y="59" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink)">Pre-Enroll</text>
+        <text x="57" y="80" text-anchor="middle" font-size="17" font-family="var(--font-mono)" fill="var(--clay-deep)">32</text>
+        <text x="57" y="96" text-anchor="middle" font-size="8" fill="var(--ink-soft)">bookings</text>
+
+        <rect x="110" y="38" width="82" height="68" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+        <text x="151" y="59" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink)">TFA</text>
+        <text x="151" y="80" text-anchor="middle" font-size="17" font-family="var(--font-mono)" fill="var(--clay-deep)">204</text>
+        <text x="151" y="96" text-anchor="middle" font-size="8" fill="var(--ink-soft)">generated</text>
+
+        <rect x="204" y="38" width="82" height="68" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+        <text x="245" y="59" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink)">LSA</text>
+        <text x="245" y="80" text-anchor="middle" font-size="17" font-family="var(--font-mono)" fill="var(--clay-deep)">18</text>
+        <text x="245" y="96" text-anchor="middle" font-size="8" fill="var(--ink-soft)">scheduled</text>
+
+        <rect x="298" y="38" width="86" height="68" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+        <text x="341" y="59" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink)">Invoice</text>
+        <text x="341" y="80" text-anchor="middle" font-size="17" font-family="var(--font-mono)" fill="var(--clay-deep)">77</text>
+        <text x="341" y="96" text-anchor="middle" font-size="8" fill="var(--ink-soft)">accounts</text>
+      </g>
+      <g stroke="var(--clay)" stroke-width="1.5" fill="none" marker-end="url(#arrowHub)">
+        <path d="M99 72 L109 72"/><path d="M193 72 L203 72"/><path d="M287 72 L297 72"/>
+      </g>
+      <defs><marker id="arrowHub" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="var(--clay)"/></marker></defs>
+      <text x="16" y="134" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">APPLICANT PIPELINE STATUS</text>
+      <rect x="16" y="144" width="368" height="14" rx="7" fill="var(--paper-dim)"/>
+      <rect x="16" y="144" width="228" height="14" rx="7" fill="var(--pass)" opacity="0.5"/>
+      <text x="16" y="176" font-family="var(--font-body)" font-size="9" fill="var(--ink-soft)">62% of active applicants are past TFA, awaiting enrollment confirmation.</text>
+      <text x="16" y="198" font-family="var(--font-mono)" font-size="8" fill="var(--ink-soft)">Illustrative mockup — not a live screenshot.</text>
+    </svg>`
+  },
+  "SYS-01": {
+    overview: "The public-facing intake point for new applicants: a 3-step booking wizard with live slot-availability checking and lock-protected submission, so two families can't grab the same consultation slot. On confirmation it auto-emails the parent, syncs the slot to the Admin Calendar, and can kick off a TFA from the same submission, no re-entry needed downstream.",
+    subModules: [
+      { title: "HomeLife Digital Intake", desc: "A separate branded landing page and enrollment form for HomeLife International Academy's pure-digital-module track. It captures parent, student, grade level, and payment-plan preference, then feeds into the same TFA and enrollment pipeline as the main booking flow, so a HomeLife applicant and a walk-in consultation applicant end up in the same downstream systems." }
+    ],
+    mockup: `<svg viewBox="0 0 400 210" xmlns="http://www.w3.org/2000/svg" width="100%">
+      <rect x="0.5" y="0.5" width="399" height="209" rx="8" fill="var(--paper)" stroke="var(--line-strong)"/>
+      <text x="16" y="24" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">CONSULTATION BOOKING — STEP 2 OF 3</text>
+      <rect x="16" y="34" width="368" height="6" rx="3" fill="var(--paper-dim)"/>
+      <rect x="16" y="34" width="245" height="6" rx="3" fill="var(--clay)"/>
+      <g font-family="var(--font-body)" font-size="10" fill="var(--ink-soft)">
+        <text x="16" y="62">Preferred Date</text>
+        <text x="206" y="62">Preferred Time</text>
+      </g>
+      <rect x="16" y="68" width="180" height="26" rx="4" fill="var(--paper-dim)" stroke="var(--line-strong)"/><text x="26" y="85" font-family="var(--font-mono)" font-size="10" fill="var(--ink)">Sep 12, 2026</text>
+      <rect x="206" y="68" width="178" height="26" rx="4" fill="var(--paper-dim)" stroke="var(--line-strong)"/><text x="216" y="85" font-family="var(--font-mono)" font-size="10" fill="var(--ink)">10:00 AM</text>
+      <text x="16" y="118" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">AVAILABLE SLOTS THIS WEEK</text>
+      <g font-family="var(--font-mono)" font-size="9">
+        <rect x="16" y="126" width="50" height="20" rx="10" fill="var(--pass)" opacity="0.15"/><text x="41" y="140" text-anchor="middle" fill="var(--pass)">Mon</text>
+        <rect x="72" y="126" width="50" height="20" rx="10" fill="var(--fail)" opacity="0.15"/><text x="97" y="140" text-anchor="middle" fill="var(--fail)">Tue</text>
+        <rect x="128" y="126" width="50" height="20" rx="10" fill="var(--pass)" opacity="0.15"/><text x="153" y="140" text-anchor="middle" fill="var(--pass)">Wed</text>
+        <rect x="184" y="126" width="50" height="20" rx="10" fill="var(--pass)" opacity="0.15"/><text x="209" y="140" text-anchor="middle" fill="var(--pass)">Thu</text>
+        <rect x="240" y="126" width="50" height="20" rx="10" fill="var(--fail)" opacity="0.15"/><text x="265" y="140" text-anchor="middle" fill="var(--fail)">Fri</text>
+      </g>
+      <rect x="16" y="158" width="368" height="30" rx="15" fill="var(--ink)"/>
+      <text x="200" y="178" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="600" fill="var(--paper)">Confirm Slot →</text>
+      <text x="16" y="202" font-family="var(--font-mono)" font-size="8" fill="var(--ink-soft)">Illustrative mockup — not a live screenshot.</text>
+    </svg>`
+  },
+  "SYS-02": {
+    overview: "A separate scheduling system for the Learning Skills Assessment exam, distinct from the consultation booking above. Handles confirmation dialogs, row-locking so two staff members can't double-book the same slot, and token-based rescheduling: a parent gets an email link that lets them move their own exam slot without calling the office.",
+    subModules: [],
+    mockup: `<svg viewBox="0 0 400 210" xmlns="http://www.w3.org/2000/svg" width="100%">
+      <rect x="0.5" y="0.5" width="399" height="209" rx="8" fill="var(--paper)" stroke="var(--line-strong)"/>
+      <text x="16" y="26" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">LSA BOOKING — UPCOMING EXAMS</text>
+      <g font-family="var(--font-body)" font-size="10" fill="var(--ink)">
+        <text x="16" y="52">Student</text><text x="150" y="52">Exam Date</text><text x="256" y="52">Status</text>
+      </g>
+      <line x1="16" y1="60" x2="384" y2="60" stroke="var(--line-strong)"/>
+      <g font-family="var(--font-body)" font-size="10.5" fill="var(--ink)">
+        <text x="16" y="80">J. Dela Cruz</text><text x="150" y="80">Sep 9, 10:00 AM</text>
+        <text x="16" y="106">M. Santos</text><text x="150" y="106">Sep 9, 1:00 PM</text>
+        <text x="16" y="132">A. Bautista</text><text x="150" y="132">Sep 10, 9:00 AM</text>
+      </g>
+      <rect x="256" y="70" width="72" height="16" rx="8" fill="var(--pass)" opacity="0.15"/><text x="292" y="82" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--pass)">CONFIRMED</text>
+      <rect x="256" y="96" width="72" height="16" rx="8" fill="var(--sand)" opacity="0.35"/><text x="292" y="108" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--clay-deep)">RESCHEDULED</text>
+      <rect x="256" y="122" width="72" height="16" rx="8" fill="var(--pass)" opacity="0.15"/><text x="292" y="134" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--pass)">CONFIRMED</text>
+      <rect x="16" y="156" width="368" height="34" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)" stroke-dasharray="3 3"/>
+      <text x="30" y="177" font-family="var(--font-mono)" font-size="9" fill="var(--ink-soft)">Reschedule link sent to parent email — token-gated, single use.</text>
+    </svg>`
+  },
+  "SYS-03": {
+    overview: "The engine that turns a raw applicant record into a finished Tuition Fee Assessment PDF, across five student categories (new, SPED, continuing, scholar, and combinations of these) each with different rate logic. Admin reviews the auto-filled draft before sending, rather than generating and emailing blind, and can regenerate on demand if a detail changes.",
+    subModules: [],
+    mockup: `<svg viewBox="0 0 400 210" xmlns="http://www.w3.org/2000/svg" width="100%">
+      <rect x="0.5" y="0.5" width="399" height="209" rx="8" fill="var(--paper)" stroke="var(--line-strong)"/>
+      <text x="16" y="26" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">TFA GENERATOR — REVIEW QUEUE</text>
+      <g font-family="var(--font-body)" font-size="10" fill="var(--ink)">
+        <text x="16" y="52">Student</text><text x="180" y="52">Category</text><text x="280" y="52">Status</text>
+      </g>
+      <line x1="16" y1="60" x2="384" y2="60" stroke="var(--line-strong)"/>
+      <g font-family="var(--font-body)" font-size="10.5" fill="var(--ink)">
+        <text x="16" y="80">R. Lim</text><text x="180" y="80">NEW</text>
+        <text x="16" y="106">C. Torres</text><text x="180" y="106">SCHOLAR</text>
+        <text x="16" y="132">P. Navarro</text><text x="180" y="132">CONTINUING</text>
+      </g>
+      <rect x="280" y="70" width="76" height="16" rx="8" fill="var(--sand)" opacity="0.35"/><text x="318" y="82" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--clay-deep)">DRAFT</text>
+      <rect x="280" y="96" width="76" height="16" rx="8" fill="var(--pass)" opacity="0.15"/><text x="318" y="108" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--pass)">SENT</text>
+      <rect x="280" y="122" width="76" height="16" rx="8" fill="var(--pass)" opacity="0.15"/><text x="318" y="134" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--pass)">SENT</text>
+      <rect x="16" y="154" width="150" height="40" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+      <text x="91" y="171" text-anchor="middle" font-family="var(--font-mono)" font-size="8" fill="var(--ink-soft)">GENERATED</text>
+      <text x="91" y="188" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--clay-deep)">204 PDFs</text>
+      <rect x="176" y="154" width="208" height="40" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+      <text x="280" y="171" text-anchor="middle" font-family="var(--font-mono)" font-size="8" fill="var(--ink-soft)">FAILED / REJECTED OUTPUTS</text>
+      <text x="280" y="188" text-anchor="middle" font-family="var(--font-display)" font-size="15" font-weight="600" fill="var(--pass)">0</text>
+    </svg>`
+  },
+  "SYS-04": {
+    overview: "The core billing engine: generates statements, tracks payments against installment schemes, and automates 7-day, 1-day, and overdue reminder emails so Admin isn't manually chasing every family. Two connected pieces extend it further, shown below.",
+    subModules: [
+      { title: "Parent Payment Portal", desc: "A token-linked page a parent reaches straight from their invoice email, no login and no re-filling a form. They pick down payment or full amount, choose a payment channel, enter what they paid, and attach a photo of proof. Admin's job shrinks from manually encoding every payment to confirming it against the attached proof." },
+      { title: "Additional Fees Ledger", desc: "Tracks one-time add-on charges outside the regular tuition schedule: tutorial, reading headstart, ANALItic Math, abacus, shuttle service, uniform, and franchisee fees. Works for enrolled students and outside payers alike, with the same category and status breakdown as the core billing dashboard, so add-ons don't get lost in side spreadsheets." }
+    ],
+    mockup: `<svg viewBox="0 0 400 230" xmlns="http://www.w3.org/2000/svg" width="100%">
+      <rect x="0.5" y="0.5" width="399" height="229" rx="8" fill="var(--paper)" stroke="var(--line-strong)"/>
+      <text x="16" y="24" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">INVOICE & BILLING — OVERVIEW</text>
+      <g font-family="var(--font-body)">
+        <rect x="16" y="34" width="115" height="46" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+        <text x="24" y="50" font-family="var(--font-mono)" font-size="8" fill="var(--ink-soft)">ACTIVE STUDENTS</text>
+        <text x="24" y="70" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--ink)">70</text>
+
+        <rect x="139" y="34" width="115" height="46" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+        <text x="147" y="50" font-family="var(--font-mono)" font-size="8" fill="var(--ink-soft)">OVERDUE TRANCHES</text>
+        <text x="147" y="70" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--fail)">6</text>
+
+        <rect x="262" y="34" width="122" height="46" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+        <text x="270" y="50" font-family="var(--font-mono)" font-size="8" fill="var(--ink-soft)">REMINDERS SENT</text>
+        <text x="270" y="70" font-family="var(--font-display)" font-size="18" font-weight="600" fill="var(--clay-deep)">142</text>
+      </g>
+
+      <text x="16" y="102" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">PAYMENT PORTAL — TRANCHE 2</text>
+      <rect x="16" y="110" width="368" height="38" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+      <text x="26" y="126" font-family="var(--font-body)" font-size="10" fill="var(--ink)">₱11,250 due · GCash · proof attached</text>
+      <rect x="316" y="120" width="58" height="18" rx="9" fill="var(--sand)" opacity="0.35"/><text x="345" y="132" text-anchor="middle" font-family="var(--font-mono)" font-size="8" fill="var(--clay-deep)">PENDING</text>
+
+      <text x="16" y="172" font-family="var(--font-mono)" font-size="9" letter-spacing="1" fill="var(--ink-soft)">ADDITIONAL FEES LEDGER</text>
+      <rect x="16" y="180" width="368" height="34" rx="6" fill="var(--paper-dim)" stroke="var(--line-strong)"/>
+      <text x="26" y="200" font-family="var(--font-body)" font-size="9.5" fill="var(--ink)">Shuttle Service — R. Lim — ₱1,500</text>
+      <rect x="316" y="188" width="58" height="18" rx="9" fill="var(--pass)" opacity="0.15"/><text x="345" y="200" text-anchor="middle" font-family="var(--font-mono)" font-size="8" fill="var(--pass)">PAID</text>
+    </svg>`
+  }
+};
 
 /* ---------- MOBILE NAV ---------- */
 const navToggle = document.getElementById("navToggle");
@@ -674,6 +978,7 @@ function statusClass(status) {
     case "IN PRODUCTION": return "status-production";
     case "PENDING DEPLOYMENT": return "status-pending";
     case "IN PROGRESS": return "status-progress";
+    case "PLANNED": return "status-archived";
     default: return "status-archived";
   }
 }
@@ -699,12 +1004,44 @@ function renderProjects() {
       <h3>${p.title}</h3>
       <p>${p.desc}</p>
       <div class="card-tags">${p.tags.map(t => `<span>${t}</span>`).join("")}</div>
-      ${p.link ? `<a class="card-link" href="${p.link}" target="_blank" rel="noopener">View case →</a>` : `<button class="card-link" disabled style="opacity:.5;cursor:default">View case →</button>`}
+      <button class="card-link" onclick="openDetailModal('${p.id}')">View case →</button>
     `;
     projectsGrid.appendChild(card);
   });
 }
 renderProjects();
+
+/* ---------- PROJECT DETAIL MODAL ---------- */
+const detailModal = document.getElementById("detailModal");
+
+function openDetailModal(id) {
+  const p = projects.find(x => x.id === id);
+  if (!p) return;
+  document.getElementById("detailId").textContent = p.id;
+  const statusEl = document.getElementById("detailStatus");
+  statusEl.textContent = p.status;
+  statusEl.className = "card-status " + statusClass(p.status);
+  document.getElementById("detailTitle").textContent = p.title;
+  document.getElementById("detailDesc").textContent = p.desc;
+  document.getElementById("detailMockup").innerHTML = p.mockup || "";
+  document.getElementById("detailIncludes").innerHTML = p.includes || "";
+  document.getElementById("detailTags").innerHTML = p.tags.map(t => `<span>${t}</span>`).join("");
+  document.getElementById("detailLiveLink").innerHTML = p.link ? `<a class="detail-live-link" href="${p.link}" target="_blank" rel="noopener">View live demo →</a>` : "";
+  detailModal.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeDetailModal() {
+  detailModal.hidden = true;
+  document.body.style.overflow = "";
+}
+
+detailModal.addEventListener("click", (e) => {
+  if (e.target === detailModal) closeDetailModal();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !detailModal.hidden) closeDetailModal();
+});
 
 </script>
 </body>
